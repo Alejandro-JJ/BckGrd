@@ -1,5 +1,6 @@
 # BckGrd
-Was bored. Needed minimalistic wallpapers for my phone and desktop.
+Was bored. Needed minimalistic, random generated 
+ wallpapers for my phone and desktop.
 
 Got it.
 
